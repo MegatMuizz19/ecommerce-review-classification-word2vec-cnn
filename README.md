@@ -2,7 +2,7 @@
 
 A deep learning system that detects **irrelevant e-commerce reviews** (e.g. "fast delivery, thanks seller!" left on a food product with no mention of taste or quality) using a combination of **Word2Vec** word embeddings and a **CNN** classifier.
 
-Originally built as my Final Year Project (FYP) for the Bachelor of Information Systems (Hons.) Intelligent Systems Engineering at Universiti Teknologi MARA — cleaned up here into a reusable, runnable project.
+Originally built as my Final Year Project (FYP) for the Bachelor of Information Systems (Hons.) Intelligent Systems Engineering at Universiti Teknologi MARA
 
 📄 [Read the full thesis (PDF)](docs/thesis.pdf) — full methodology, literature review, and results
 
