@@ -124,7 +124,7 @@ export SHOPEE_COOKIE="your_cookie_string_here"
 python src/scrape.py --shop-id 2290586 --item-id 3231834640 --output data/raw_reviews.csv
 ```
 
-> **Note:** this uses Shopee's undocumented internal API. It's provided as a reference implementation of the data-collection methodology described in the report — use responsibly and be mindful of Shopee's Terms of Service. Session cookies expire quickly, so you'll need to grab a fresh one from your own browser session (DevTools → Network tab → any request → Cookie header).
+> **Note:** this uses Shopee's API that were publicly showned in Shopee Open Platform website at that particular of time. It's provided as a reference implementation of the data-collection methodology described in the report — use responsibly and be mindful of Shopee's Terms of Service. Session cookies expire quickly, so you'll need to grab a fresh one from your own browser session (DevTools → Network tab → any request → Cookie header).
 
 ## Model details
 
