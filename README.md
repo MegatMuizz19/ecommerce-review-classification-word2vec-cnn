@@ -92,6 +92,7 @@ The trained model and tokenizer are already included in `models/`, so you can ru
 ```bash
 streamlit run app/app.py
 ```
+<img width="1907" height="920" alt="image" src="https://github.com/user-attachments/assets/ba719de8-2ba6-44f8-87ab-42044d4a930a" />
 
 ### 3. Classify a review from the command line
 
