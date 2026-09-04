@@ -1,4 +1,4 @@
-# 🛒 Shopee Irrelevant Review Detector
+# 🛒ecommerce-review-classification-word2vec-cnn
 
 A deep learning system that detects **irrelevant e-commerce reviews** (e.g. "fast delivery, thanks seller!" left on a food product with no mention of taste or quality) using a combination of **Word2Vec** word embeddings and a **CNN** classifier.
 
